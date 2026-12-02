@@ -39,7 +39,7 @@ Interactive Power BI dashboard for analytics
 
 🧠 Machine Learning
 
-Model used: ( Random Forest and Logistic Regression)
+Model used: (  Logistic Regression)
 
 Input: Customer features dataset
 
